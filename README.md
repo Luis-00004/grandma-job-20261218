@@ -6,9 +6,9 @@
 
 ## The line
 
-> Grandma, I'm a product manager: I don't cook; I pick the menu, calm the cooks, then proudly take credit when everyone asks for seconds.
+> Grandma, I'm an influencer: I film your soup, never cook, and bow when strangers beg for seconds.
 
-One sentence, 24 words, 135 characters.
+One sentence, 17 words, 97 characters.
 
 ## How to run
 
@@ -22,18 +22,16 @@ sentence, at most 25 words, 1–200 characters, single line, UTF-8 output.
 
 ## Why it works
 
-Product manager is the modern job nobody can explain at the dinner table, so
-the line maps it onto the one workplace grandma knows best — her kitchen:
+Influencer is the modern job nobody can explain at the dinner table, so the
+line maps it onto the one workplace grandma knows best — her kitchen:
 
-- **"I don't cook"** — the honest confession up front: a product manager
-  doesn't build the thing. That small shock is the first laugh.
-- **"I pick the menu"** — deciding what gets made is the actual job, in
-  words anyone who has planned a family dinner understands instantly.
-- **"calm the cooks"** — stakeholder wrangling, translated into soothing
-  strong personalities in a hot kitchen.
-- **"proudly take credit when everyone asks for seconds"** — the proud
-  twist: success is measured in seconds requested, and yes, he takes the
-  credit for a meal he never touched.
+- **"I film your soup"** — the whole job in four words, and it's personal:
+  the content is grandma's own cooking. No jargon left to translate.
+- **"never cook"** — the honest confession: the fame is built on a meal he
+  never touched. That small shock is the laugh.
+- **"bow when strangers beg for seconds"** — the proud twist: an audience
+  of strangers, success measured in seconds requested, and yes, he takes
+  the bow for her soup.
 
-Every beat is a concrete household image, the job is named plainly, and the
-punchline lands on the last word.
+Three concrete beats — film, never cook, bow — the job named plainly, and
+the punchline lands on the last word.
