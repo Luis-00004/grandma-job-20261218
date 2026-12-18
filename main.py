@@ -10,8 +10,8 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "Grandma, I'm a product manager: I don't cook; I pick the menu, "
-    "calm the cooks, then proudly take credit when everyone asks for seconds."
+    "Grandma, I'm an influencer: I film your soup, never cook, "
+    "and bow when strangers beg for seconds."
 )
 
 
